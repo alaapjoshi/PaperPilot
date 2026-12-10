@@ -1,20 +1,5 @@
-<!doctype html>
-<html><head><meta charset="utf-8"><link rel="stylesheet" href="brand.css">
-<style>
-  :root { --w: 1280px; --h: 640px; }
-  .left { position: absolute; left: 64px; top: 64px; width: 520px; display: flex; flex-direction: column; gap: 24px; }
-  h1 { font-size: 72px; font-weight: 800; letter-spacing: -0.03em; line-height: 1; }
-  .pitch { font-size: 28px; line-height: 1.35; color: var(--muted); }
-  .chips { margin-top: 8px; }
-  .by { position: absolute; left: 64px; bottom: 56px; font-size: 16px; color: var(--muted); }
-  .window { position: absolute; right: 64px; top: 120px; width: 600px; }
-</style></head>
-<body>
-  <div class="left">
-    <h1>PaperPilot</h1>
-    <div class="pitch">Draw an instrument on paper. Take a picture. Tap the paper to play it.</div>
-    <div class="chips"><span class="chip">React</span><span class="chip">TypeScript</span><span class="chip">MediaPipe</span><span class="chip">Gemini</span></div>
-  </div>
-  <div class="by">Alaap Joshi &amp; Aryan Acharya · Princeton Hacks 2026</div>
-  <div class="window"><div class="bar"><i></i><i></i><i></i></div><img src="shots/play.jpg" alt=""></div>
-</body></html>
+<!doctype html><html><head><meta charset="utf-8"><link rel="stylesheet" href="glass.css"><style>body{width:1280px;height:640px;}</style></head><body><div style="display:flex;height:100%;padding:56px 64px;gap:48px;align-items:center">
+<div style="flex:0 0 500px"><div class="title" style="font-size:82px;line-height:1">PaperPilot</div>
+<div class="muted" style="font-size:27px;line-height:1.4;margin:20px 0 28px">Draw an instrument on paper. Take a picture. Tap the paper to play it.</div><span class="chip">React</span><span class="chip">TypeScript</span><span class="chip">MediaPipe</span><span class="chip">Gemini</span></div>
+<div style="flex:1;min-width:0"><div class="glass shot" style="border-radius:22px"><img src="shots/play.jpg"></div></div></div>
+<div class="muted" style="position:absolute;left:64px;bottom:30px;font-size:19px">Alaap Joshi</div></body></html>
