@@ -1,0 +1,27 @@
+{
+  "title": "PaperPilot",
+  "eyebrow": "Web app",
+  "tagline": "Draw an instrument on paper and play it with a webcam.",
+  "chips": [
+    "React",
+    "TypeScript",
+    "MediaPipe",
+    "Gemini"
+  ],
+  "accent": "#38BDF8",
+  "stats": [
+    [
+      "32",
+      "Controls per AI scan, max"
+    ],
+    [
+      "10",
+      "Fingertips supported"
+    ],
+    [
+      "55",
+      "Test cases"
+    ]
+  ],
+  "shot": "/Users/alaapjoshi/Developer/readme-redo/PaperPilot/docs/images/src/shots/play.jpg"
+}
